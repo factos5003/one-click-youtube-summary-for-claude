@@ -2,6 +2,10 @@
 
 Paste a YouTube link into the Claude desktop app and get a summary with clickable timestamps, usually in seconds.
 
+### [⬇ Download the install file](https://github.com/factos5003/claude-youtube-captions/releases/latest/download/claude-youtube-captions.mcpb)
+
+You only need this one file. Then follow the [install steps](#install). The other files on this page are the source code, which you can ignore unless you want to read or change it.
+
 This is a small local connector. It reads the video's captions through your own internet connection and hands them to Claude, which writes the summary. It needs no API key.
 
 > **Unofficial.** This project is not affiliated with YouTube, Google or Anthropic. See [Limits and caution](#limits-and-caution) before you use it.
@@ -15,9 +19,12 @@ You need the [Claude desktop app](https://claude.com/download) on one of these:
 
 You don't need to install Python. Claude downloads its own copy for this kind of extension.
 
-1. Download `claude-youtube-captions.mcpb` from the [latest release](../../releases/latest).
-2. In Claude, go to **Settings > Desktop app > Extensions > Advanced settings > Install Extension** and choose the file. In older versions, Extensions is directly under Settings. Double-clicking the file may also work, but on some Windows PCs it doesn't open Claude.
-3. Review the details and select **Install**. Claude shows a security warning here; see [Is it safe?](#is-it-safe)
+1. [Download `claude-youtube-captions.mcpb`](https://github.com/factos5003/claude-youtube-captions/releases/latest/download/claude-youtube-captions.mcpb).
+2. In Claude, go to **Settings > Desktop app > Extensions > Advanced settings > Install Extension** and choose the file from your Downloads folder.
+3. Select **Install**, then **Install** again on the pop-up. Claude shows a security warning first; see [Is it safe?](#is-it-safe)
+4. Start a new normal chat and paste a YouTube link.
+
+In older versions of Claude, Extensions is directly under Settings. Double-clicking the file may also work, but on some Windows PCs it doesn't open Claude.
 
 The first start can take a minute while Python and a few packages download.
 
