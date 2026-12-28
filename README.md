@@ -10,6 +10,20 @@ This is a small local connector. It reads the video's captions through your own 
 
 > **Unofficial.** This project is not affiliated with YouTube, Google or Anthropic. See [Limits and caution](#limits-and-caution) before you use it.
 
+## With and without the connector
+
+The same link, pasted into Claude both ways.
+
+**With the connector**, Claude reads what was said, so you get specifics and timestamps:
+
+<img src="docs/with-connector.png" width="546" alt="Claude's summary with the connector: an overview, detailed key highlights with timestamps, and key takeaways">
+
+**Without the connector**, Claude couldn't get a transcript here, so it worked from the video's description and chapter list:
+
+<img src="docs/without-connector.png" width="542" alt="Claude's reply without the connector: a short list of topics, with a note that it couldn't get a transcript">
+
+The second screenshot is cropped to leave out Claude's follow-up questions. This video has a detailed description and chapters, so a video without them may give Claude less to work with.
+
 ## Install
 
 You need the [Claude desktop app](https://claude.com/download) on one of these:
