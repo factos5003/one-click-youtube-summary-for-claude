@@ -40,9 +40,11 @@ You don't need to install Python. Claude downloads its own copy for this kind of
 
 In older versions of Claude, Extensions is directly under Settings. Double-clicking the file may also work, but on some Windows PCs it doesn't open Claude.
 
-**Updating from YouTube Captions (version 1.0.0)?** It's the same extension with a new name. Download the file again and repeat steps 2 and 3. If you then see both names under Extensions, remove YouTube Captions.
-
 The first start can take a minute while Python and a few packages download.
+
+### Updating
+
+The extension doesn't update by itself. To get a new version, download the install file again and follow the same steps. Claude shows **Update** instead of **Install**, and the new version replaces the old one. Version 1.0.0 was called YouTube Captions.
 
 ## Use
 
