@@ -58,7 +58,14 @@ Then paste a link into a normal chat:
 https://www.youtube.com/watch?v=VIDEO_ID
 ```
 
-If Claude asks to use **Get YouTube captions**, allow it. You can also ask something specific, such as "What does this video say about pricing?"
+If Claude asks to use **Get YouTube captions**, allow it.
+
+You can also ask for something specific, with the link or afterwards:
+
+- "What does this video say about pricing, and when?"
+- "Give me the exact quote where they explain the main idea."
+- "Translate the main points into Spanish."
+- "Turn this into revision notes."
 
 It works with normal videos, Shorts and past live streams that have captions, including automatic ones.
 
