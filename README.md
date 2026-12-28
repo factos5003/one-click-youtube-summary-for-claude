@@ -64,6 +64,7 @@ Edit `SUMMARY_FORMAT` in [`src/server.py`](src/server.py), then build the packag
 ## Troubleshooting
 
 - **Claude doesn't use the connector:** check that it is switched on under **Settings > Extensions**, then start a new chat.
+- **Auto mode blocks the caption lookup:** reply in the chat that Claude may use YouTube Captions for this video.
 - **The connector fails to start:** check that your network allows downloads from GitHub and PyPI, which the first start needs. Then quit Claude completely and reopen it.
 - **"YouTube refused the caption request":** turn off any VPN, or try again later.
 
