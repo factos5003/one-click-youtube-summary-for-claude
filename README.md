@@ -16,7 +16,7 @@ You need the [Claude desktop app](https://claude.com/download) on one of these:
 You don't need to install Python. Claude downloads its own copy for this kind of extension.
 
 1. Download `claude-youtube-captions.mcpb` from the [latest release](../../releases/latest).
-2. In Claude, go to **Settings > Extensions > Advanced settings > Install Extension** and choose the file. Double-clicking the file may also work, but on some Windows PCs it doesn't open Claude.
+2. In Claude, go to **Settings > Desktop app > Extensions > Advanced settings > Install Extension** and choose the file. In older versions, Extensions is directly under Settings. Double-clicking the file may also work, but on some Windows PCs it doesn't open Claude.
 3. Review the details and select **Install**. Claude shows a security warning here; see [Is it safe?](#is-it-safe)
 
 The first start can take a minute while Python and a few packages download.
@@ -51,7 +51,7 @@ When you install it, Claude warns that the extension gets "access to everything 
 - **Other people's code:** it relies on open-source packages, mainly [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) and the [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk). Their exact versions are fixed in [`uv.lock`](uv.lock). On 28 December 2026, none of the 37 listed packages had a known vulnerability in the [OSV database](https://osv.dev).
 - **What was read:** Claude, the AI that helped build this, read the code of youtube-transcript-api 1.2.6 (apart from its tests). It contacts only YouTube unless a proxy is set up, which this extension doesn't do, and it doesn't open your files. It does present itself to YouTube as the YouTube Android app, and accepts YouTube's cookie notice automatically if one appears. The other packages, about 400,000 lines plus compiled files, were not read. This was not a professional security audit.
 
-No software is risk-free. Only install the file from this repository's [Releases page](../../releases), not a copy someone sends you. You can remove it at any time under **Settings > Extensions**.
+No software is risk-free. Only install the file from this repository's [Releases page](../../releases), not a copy someone sends you. You can remove it at any time under **Settings > Desktop app > Extensions**.
 
 ## Privacy
 
@@ -63,7 +63,7 @@ Edit `SUMMARY_FORMAT` in [`src/server.py`](src/server.py), then build the packag
 
 ## Troubleshooting
 
-- **Claude doesn't use the connector:** check that it is switched on under **Settings > Extensions**, then start a new chat.
+- **Claude doesn't use the connector:** check that it is switched on under **Settings > Desktop app > Extensions**, then start a new chat.
 - **Auto mode blocks the caption lookup:** reply in the chat that Claude may use YouTube Captions for this video.
 - **The connector fails to start:** check that your network allows downloads from GitHub and PyPI, which the first start needs. Then quit Claude completely and reopen it.
 - **"YouTube refused the caption request":** turn off any VPN, or try again later.
