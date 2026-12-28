@@ -48,7 +48,8 @@ When you install it, Claude warns that the extension gets "access to everything 
 
 - **What its own code does:** it takes a YouTube link, asks YouTube for the title and captions, and passes them to Claude. It does not open your personal files. You can read all of it in [`src`](src); it is two short files.
 - **What gets downloaded:** on first start, Claude downloads Python and the packages this extension needs.
-- **Other people's code:** it relies on open-source packages, mainly [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) and the [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk). Their exact versions are fixed in [`uv.lock`](uv.lock). On 28 December 2026, none of the 37 listed packages had a known vulnerability in the [OSV database](https://osv.dev). Their code has not been reviewed line by line.
+- **Other people's code:** it relies on open-source packages, mainly [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) and the [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk). Their exact versions are fixed in [`uv.lock`](uv.lock). On 28 December 2026, none of the 37 listed packages had a known vulnerability in the [OSV database](https://osv.dev).
+- **What was read:** Claude, the AI that helped build this, read the code of youtube-transcript-api 1.2.6 (apart from its tests). It contacts only YouTube unless a proxy is set up, which this extension doesn't do, and it doesn't open your files. It does present itself to YouTube as the YouTube Android app, and accepts YouTube's cookie notice automatically if one appears. The other packages, about 400,000 lines plus compiled files, were not read. This was not a professional security audit.
 
 No software is risk-free. Only install the file from this repository's [Releases page](../../releases), not a copy someone sends you. You can remove it at any time under **Settings > Extensions**.
 
