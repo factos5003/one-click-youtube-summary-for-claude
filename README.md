@@ -1,8 +1,8 @@
-# YouTube Captions for Claude
+# One-click YouTube link to captions and summary for Claude
 
 Paste a YouTube link into the Claude desktop app and get a summary with clickable timestamps, usually in seconds.
 
-### [⬇ Download the install file](https://github.com/factos5003/claude-youtube-captions/releases/latest/download/claude-youtube-captions.mcpb)
+### [⬇ Download the install file](https://github.com/factos5003/one-click-youtube-summary-for-claude/releases/latest/download/claude-youtube-captions.mcpb)
 
 You only need this one file. Then follow the [install steps](#install). The other files on this page are the source code, which you can ignore unless you want to read or change it.
 
@@ -19,7 +19,7 @@ You need the [Claude desktop app](https://claude.com/download) on one of these:
 
 You don't need to install Python. Claude downloads its own copy for this kind of extension.
 
-1. [Download `claude-youtube-captions.mcpb`](https://github.com/factos5003/claude-youtube-captions/releases/latest/download/claude-youtube-captions.mcpb).
+1. [Download `claude-youtube-captions.mcpb`](https://github.com/factos5003/one-click-youtube-summary-for-claude/releases/latest/download/claude-youtube-captions.mcpb).
 2. In Claude, go to **Settings > Desktop app > Extensions > Advanced settings > Install Extension** and choose the file from your Downloads folder.
 3. Select **Install**, then **Install** again on the pop-up. Claude shows a security warning first; see [Is it safe?](#is-it-safe)
 4. Start a new normal chat and paste a YouTube link.
