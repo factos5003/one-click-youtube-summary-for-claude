@@ -17,7 +17,7 @@ You don't need to install Python. Claude downloads its own copy for this kind of
 
 1. Download `claude-youtube-captions.mcpb` from the [latest release](../../releases/latest).
 2. In Claude, go to **Settings > Extensions > Advanced settings > Install Extension** and choose the file. Double-clicking the file may also work, but on some Windows PCs it doesn't open Claude.
-3. Review the details and select **Install**.
+3. Review the details and select **Install**. Claude shows a security warning here; see [Is it safe?](#is-it-safe)
 
 The first start can take a minute while Python and a few packages download.
 
@@ -41,6 +41,16 @@ It works with normal videos, Shorts and past live streams that have captions, in
 - **It may stop working.** It uses [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api), which relies on an undocumented part of YouTube.
 - **YouTube's terms.** [YouTube's Terms of Service](https://www.youtube.com/t/terms) restrict automated access. Read them and decide whether your use is allowed.
 - **Check important facts.** Automatic captions contain mistakes, and summaries can too.
+
+## Is it safe?
+
+When you install it, Claude warns that the extension gets "access to everything on your computer". That warning is accurate: the extension runs as a normal program with your user account's access, and Anthropic has not reviewed it. Here is what to weigh up:
+
+- **What its own code does:** it takes a YouTube link, asks YouTube for the title and captions, and passes them to Claude. It does not open your personal files. You can read all of it in [`src`](src); it is two short files.
+- **What gets downloaded:** on first start, Claude downloads Python and the packages this extension needs.
+- **Other people's code:** it relies on open-source packages, mainly [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) and the [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk). Their exact versions are fixed in [`uv.lock`](uv.lock). On 28 December 2026, none of the 37 listed packages had a known vulnerability in the [OSV database](https://osv.dev). Their code has not been reviewed line by line.
+
+No software is risk-free. Only install the file from this repository's [Releases page](../../releases), not a copy someone sends you. You can remove it at any time under **Settings > Extensions**.
 
 ## Privacy
 
