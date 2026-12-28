@@ -1,6 +1,6 @@
 [project]
 name = "claude-youtube-captions"
-version = "1.0.0"
+version = "1.0.1"
 description = "Local connector that lets the Claude desktop app summarise YouTube videos from their captions"
 readme = "README.md"
 requires-python = ">=3.11"

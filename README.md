@@ -42,11 +42,15 @@ In older versions of Claude, Extensions is directly under Settings. Double-click
 
 The first start can take a minute while Python and a few packages download.
 
+### Updating
+
+The extension doesn't update by itself. To get a new version, download the install file again and follow the same steps. Claude shows **Update** instead of **Install**, and the new version replaces the old one. Version 1.0.0 was called YouTube Captions.
+
 ## Use
 
-**Before you paste a link, check that YouTube Captions is switched on.** In the chat box, open the **+** menu, then **Connectors**. The switch should be blue, like this. If it's grey, click it to turn it on:
+**Before you paste a link, check that YouTube Link to Summary is switched on.** In the chat box, open the **+** menu, then **Connectors**. The switch should be blue, like this. If it's grey, click it to turn it on:
 
-<img src="docs/switch-on.png" width="305" alt="YouTube Captions in the Connectors menu with its switch on">
+<img src="docs/switch-on.png" width="362" alt="YouTube Link to Summary in the Connectors menu with its switch on">
 
 Then paste a link into a normal chat:
 
@@ -89,7 +93,7 @@ Edit `SUMMARY_FORMAT` in [`src/server.py`](src/server.py), then build the packag
 ## Troubleshooting
 
 - **Claude doesn't use the extension:** check that it is switched on in the chat box's **+** menu under **Connectors**, and under **Settings > Desktop app > Extensions**. Then start a new chat.
-- **Auto mode blocks the caption lookup:** reply in the chat that Claude may use YouTube Captions for this video.
+- **Auto mode blocks the caption lookup:** reply in the chat that Claude may use YouTube Link to Summary for this video.
 - **The extension fails to start:** check that your network allows downloads from GitHub and PyPI, which the first start needs. Then quit Claude completely and reopen it.
 - **"YouTube refused the caption request":** turn off any VPN, or try again later.
 
