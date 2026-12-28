@@ -8,13 +8,18 @@ This is a small local connector. It reads the video's captions through your own 
 
 ## Install
 
-You need the [Claude desktop app](https://claude.com/download) on Windows or Mac. It has been tested on Windows 11 only. Mac should work but has not been tried yet.
+You need the [Claude desktop app](https://claude.com/download) on one of these:
+
+- **Windows:** developed and tested on Windows 11.
+- **Mac with Apple silicon (M1 or later):** should work, but has not been tried yet. Intel Macs are not supported.
+
+You don't need to install Python. Claude downloads its own copy for this kind of extension.
 
 1. Download `claude-youtube-captions.mcpb` from the [latest release](../../releases/latest).
-2. Double-click the file. If nothing opens, go to **Settings > Extensions > Advanced settings > Install Extension** in Claude and choose it.
+2. In Claude, go to **Settings > Extensions > Advanced settings > Install Extension** and choose the file. Double-clicking the file may also work, but on some Windows PCs it doesn't open Claude.
 3. Review the details and select **Install**.
 
-The first start can take a minute while Python packages download.
+The first start can take a minute while Python and a few packages download.
 
 ## Use
 
@@ -48,7 +53,7 @@ Edit `SUMMARY_FORMAT` in [`src/server.py`](src/server.py), then build the packag
 ## Troubleshooting
 
 - **Claude doesn't use the connector:** check that it is switched on under **Settings > Extensions**, then start a new chat.
-- **The connector fails to start:** install [uv](https://docs.astral.sh/uv/getting-started/installation/), which runs its Python code, then quit Claude completely and reopen it.
+- **The connector fails to start:** check that your network allows downloads from GitHub and PyPI, which the first start needs. Then quit Claude completely and reopen it.
 - **"YouTube refused the caption request":** turn off any VPN, or try again later.
 
 ## For developers
