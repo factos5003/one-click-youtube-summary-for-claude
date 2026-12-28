@@ -1,0 +1,68 @@
+# YouTube Captions for Claude
+
+Paste a YouTube link into the Claude desktop app and get a summary with clickable timestamps, usually in seconds.
+
+This is a small local connector. It reads the video's captions through your own internet connection and hands them to Claude, which writes the summary. It needs no API key.
+
+> **Unofficial.** This project is not affiliated with YouTube, Google or Anthropic. See [Limits and caution](#limits-and-caution) before you use it.
+
+## Install
+
+You need the [Claude desktop app](https://claude.com/download) on Windows or Mac. It has been tested on Windows 11 only. Mac should work but has not been tried yet.
+
+1. Download `claude-youtube-captions.mcpb` from the [latest release](../../releases/latest).
+2. Double-click the file. If nothing opens, go to **Settings > Extensions > Advanced settings > Install Extension** in Claude and choose it.
+3. Review the details and select **Install**.
+
+The first start can take a minute while Python packages download.
+
+## Use
+
+Start a normal chat and paste a link:
+
+```
+https://www.youtube.com/watch?v=VIDEO_ID
+```
+
+If Claude asks to use **Get YouTube captions**, allow it. You can also ask something specific, such as "What does this video say about pricing?"
+
+It works with normal videos, Shorts and past live streams that have captions, including automatic ones.
+
+## Limits and caution
+
+- **Captions only.** Claude reads the words, not the picture. For a video without captions, paste a transcript instead.
+- **Desktop only.** The connector runs on your computer, so it does not work in the Claude phone app or website.
+- **YouTube may refuse requests**, especially from cloud servers, some VPNs, or after many videos in a short time. If so, wait and try later.
+- **It may stop working.** It uses [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api), which relies on an undocumented part of YouTube.
+- **YouTube's terms.** [YouTube's Terms of Service](https://www.youtube.com/t/terms) restrict automated access. Read them and decide whether your use is allowed.
+- **Check important facts.** Automatic captions contain mistakes, and summaries can too.
+
+## Privacy
+
+The connector contacts YouTube to get the title and captions. The captions then go into your Claude chat, like anything you paste there. The connector has no analytics and saves no history.
+
+## Change the summary style
+
+Edit `SUMMARY_FORMAT` in [`src/server.py`](src/server.py), then build the package again as shown below.
+
+## Troubleshooting
+
+- **Claude doesn't use the connector:** check that it is switched on under **Settings > Extensions**, then start a new chat.
+- **The connector fails to start:** install [uv](https://docs.astral.sh/uv/getting-started/installation/), which runs its Python code, then quit Claude completely and reopen it.
+- **"YouTube refused the caption request":** turn off any VPN, or try again later.
+
+## For developers
+
+You need [uv](https://docs.astral.sh/uv/) and, to build the package, [Node.js](https://nodejs.org/).
+
+```
+uv run python -m unittest discover tests
+uv run python tests/smoke_test.py "https://www.youtube.com/watch?v=VIDEO_ID"
+npx @anthropic-ai/mcpb pack . claude-youtube-captions.mcpb
+```
+
+The first command runs offline. The second contacts YouTube.
+
+## Licence
+
+[MIT](LICENSE)

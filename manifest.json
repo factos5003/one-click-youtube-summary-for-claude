@@ -1,0 +1,33 @@
+{
+  "manifest_version": "0.4",
+  "name": "claude-youtube-captions",
+  "display_name": "YouTube Captions",
+  "version": "1.0.0",
+  "description": "Paste a YouTube link and get a summary with timestamps.",
+  "long_description": "Reads a video's captions through your own internet connection, so Claude can summarise it. No API key needed. Unofficial: not affiliated with YouTube, Google or Anthropic.",
+  "author": {
+    "name": "factos5003"
+  },
+  "server": {
+    "type": "uv",
+    "entry_point": "src/server.py",
+    "mcp_config": {
+      "command": "uv",
+      "args": ["run", "--directory", "${__dirname}", "src/server.py"]
+    }
+  },
+  "tools": [
+    {
+      "name": "get_youtube_captions",
+      "description": "Get a YouTube video's title and timestamped captions"
+    }
+  ],
+  "compatibility": {
+    "platforms": ["win32", "darwin"],
+    "runtimes": {
+      "python": ">=3.11"
+    }
+  },
+  "keywords": ["youtube", "captions", "transcript", "summary"],
+  "license": "MIT"
+}
