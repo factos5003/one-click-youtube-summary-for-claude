@@ -44,9 +44,9 @@ The first start can take a minute while Python and a few packages download.
 
 ## Use
 
-**Before you paste a link, check that YouTube Captions is switched on.** In the chat box, open the **+** menu, then **Connectors**. If it looks like this, it's off, so click the switch to turn it on:
+**Before you paste a link, check that YouTube Captions is switched on.** In the chat box, open the **+** menu, then **Connectors**. The switch should be blue, like this. If it's grey, click it to turn it on:
 
-<img src="docs/switch-off.png" width="300" alt="YouTube Captions in the Connectors menu with its switch off">
+<img src="docs/switch-on.png" width="305" alt="YouTube Captions in the Connectors menu with its switch on">
 
 Then paste a link into a normal chat:
 
