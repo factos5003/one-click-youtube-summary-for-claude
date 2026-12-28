@@ -40,13 +40,17 @@ You don't need to install Python. Claude downloads its own copy for this kind of
 
 In older versions of Claude, Extensions is directly under Settings. Double-clicking the file may also work, but on some Windows PCs it doesn't open Claude.
 
+**Updating from YouTube Captions (version 1.0.0)?** It's the same extension with a new name. Download the file again and repeat steps 2 and 3. If you then see both names under Extensions, remove YouTube Captions.
+
 The first start can take a minute while Python and a few packages download.
 
 ## Use
 
-**Before you paste a link, check that YouTube Captions is switched on.** In the chat box, open the **+** menu, then **Connectors**. The switch should be blue, like this. If it's grey, click it to turn it on:
+**Before you paste a link, check that YouTube Link to Summary is switched on.** In the chat box, open the **+** menu, then **Connectors**. The switch should be blue, like this. If it's grey, click it to turn it on:
 
-<img src="docs/switch-on.png" width="305" alt="YouTube Captions in the Connectors menu with its switch on">
+<img src="docs/switch-on.png" width="305" alt="The extension in the Connectors menu with its switch on, under its earlier name, YouTube Captions">
+
+(This picture shows the extension's earlier name, YouTube Captions.)
 
 Then paste a link into a normal chat:
 
@@ -89,7 +93,7 @@ Edit `SUMMARY_FORMAT` in [`src/server.py`](src/server.py), then build the packag
 ## Troubleshooting
 
 - **Claude doesn't use the extension:** check that it is switched on in the chat box's **+** menu under **Connectors**, and under **Settings > Desktop app > Extensions**. Then start a new chat.
-- **Auto mode blocks the caption lookup:** reply in the chat that Claude may use YouTube Captions for this video.
+- **Auto mode blocks the caption lookup:** reply in the chat that Claude may use YouTube Link to Summary for this video.
 - **The extension fails to start:** check that your network allows downloads from GitHub and PyPI, which the first start needs. Then quit Claude completely and reopen it.
 - **"YouTube refused the caption request":** turn off any VPN, or try again later.
 
