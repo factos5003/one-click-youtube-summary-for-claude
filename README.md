@@ -48,9 +48,7 @@ The first start can take a minute while Python and a few packages download.
 
 **Before you paste a link, check that YouTube Link to Summary is switched on.** In the chat box, open the **+** menu, then **Connectors**. The switch should be blue, like this. If it's grey, click it to turn it on:
 
-<img src="docs/switch-on.png" width="305" alt="The extension in the Connectors menu with its switch on, under its earlier name, YouTube Captions">
-
-(This picture shows the extension's earlier name, YouTube Captions.)
+<img src="docs/switch-on.png" width="362" alt="YouTube Link to Summary in the Connectors menu with its switch on">
 
 Then paste a link into a normal chat:
 
