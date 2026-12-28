@@ -44,7 +44,11 @@ The first start can take a minute while Python and a few packages download.
 
 ## Use
 
-Start a normal chat and paste a link:
+**Before you paste a link, check that YouTube Captions is switched on.** In the chat box, open the **+** menu, then **Connectors**. If it looks like this, it's off, so click the switch to turn it on:
+
+<img src="docs/switch-off.png" width="300" alt="YouTube Captions in the Connectors menu with its switch off">
+
+Then paste a link into a normal chat:
 
 ```
 https://www.youtube.com/watch?v=VIDEO_ID
@@ -84,7 +88,7 @@ Edit `SUMMARY_FORMAT` in [`src/server.py`](src/server.py), then build the packag
 
 ## Troubleshooting
 
-- **Claude doesn't use the extension:** check that it is switched on under **Settings > Desktop app > Extensions**, then start a new chat.
+- **Claude doesn't use the extension:** check that it is switched on in the chat box's **+** menu under **Connectors**, and under **Settings > Desktop app > Extensions**. Then start a new chat.
 - **Auto mode blocks the caption lookup:** reply in the chat that Claude may use YouTube Captions for this video.
 - **The extension fails to start:** check that your network allows downloads from GitHub and PyPI, which the first start needs. Then quit Claude completely and reopen it.
 - **"YouTube refused the caption request":** turn off any VPN, or try again later.
