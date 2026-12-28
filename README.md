@@ -6,21 +6,21 @@ Paste a YouTube link into the Claude desktop app and get a summary with clickabl
 
 You only need this one file. Then follow the [install steps](#install). The other files on this page are the source code, which you can ignore unless you want to read or change it.
 
-This is a small local connector. It reads the video's captions through your own internet connection and hands them to Claude, which writes the summary. It needs no API key.
+This is a **Claude desktop extension**: a small add-on that you install in the Claude desktop app. It reads the video's captions through your own internet connection and hands them to Claude, which writes the summary. It needs no API key.
 
 > **Unofficial.** This project is not affiliated with YouTube, Google or Anthropic. See [Limits and caution](#limits-and-caution) before you use it.
 
-## With and without the connector
+## With and without the extension
 
 The same link, pasted into Claude both ways.
 
-**With the connector**, Claude reads what was said, so you get specifics and timestamps:
+**With the extension**, Claude reads what was said, so you get specifics and timestamps:
 
-<img src="docs/with-connector.png" width="546" alt="Claude's summary with the connector: an overview, detailed key highlights with timestamps, and key takeaways">
+<img src="docs/with-connector.png" width="546" alt="Claude's summary with the extension: an overview, detailed key highlights with timestamps, and key takeaways">
 
-**Without the connector**, Claude couldn't get a transcript here, so it worked from the video's description and chapter list:
+**Without the extension**, Claude couldn't get a transcript here, so it worked from the video's description and chapter list:
 
-<img src="docs/without-connector.png" width="542" alt="Claude's reply without the connector: a short list of topics, with a note that it couldn't get a transcript">
+<img src="docs/without-connector.png" width="542" alt="Claude's reply without the extension: a short list of topics, with a note that it couldn't get a transcript">
 
 The second screenshot is cropped to leave out Claude's follow-up questions. This video has a detailed description and chapters, so a video without them may give Claude less to work with.
 
@@ -57,7 +57,7 @@ It works with normal videos, Shorts and past live streams that have captions, in
 ## Limits and caution
 
 - **Captions only.** Claude reads the words, not the picture. For a video without captions, paste a transcript instead.
-- **Desktop only.** The connector runs on your computer, so it does not work in the Claude phone app or website.
+- **Desktop only.** The extension runs on your computer, so it does not work in the Claude phone app or website.
 - **YouTube may refuse requests**, especially from cloud servers, some VPNs, or after many videos in a short time. If so, wait and try later.
 - **It may stop working.** It uses [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api), which relies on an undocumented part of YouTube.
 - **YouTube's terms.** [YouTube's Terms of Service](https://www.youtube.com/t/terms) restrict automated access. Read them and decide whether your use is allowed.
@@ -76,7 +76,7 @@ No software is risk-free. Only install the file from this repository's [Releases
 
 ## Privacy
 
-The connector contacts YouTube to get the title and captions. The captions then go into your Claude chat, like anything you paste there. The connector has no analytics and saves no history.
+The extension contacts YouTube to get the title and captions. The captions then go into your Claude chat, like anything you paste there. The extension has no analytics and saves no history.
 
 ## Change the summary style
 
@@ -84,9 +84,9 @@ Edit `SUMMARY_FORMAT` in [`src/server.py`](src/server.py), then build the packag
 
 ## Troubleshooting
 
-- **Claude doesn't use the connector:** check that it is switched on under **Settings > Desktop app > Extensions**, then start a new chat.
+- **Claude doesn't use the extension:** check that it is switched on under **Settings > Desktop app > Extensions**, then start a new chat.
 - **Auto mode blocks the caption lookup:** reply in the chat that Claude may use YouTube Captions for this video.
-- **The connector fails to start:** check that your network allows downloads from GitHub and PyPI, which the first start needs. Then quit Claude completely and reopen it.
+- **The extension fails to start:** check that your network allows downloads from GitHub and PyPI, which the first start needs. Then quit Claude completely and reopen it.
 - **"YouTube refused the caption request":** turn off any VPN, or try again later.
 
 ## For developers
